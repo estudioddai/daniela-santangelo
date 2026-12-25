@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daniela-santangelo.vercel.app/sitemap.xml
